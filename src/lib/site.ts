@@ -21,7 +21,7 @@ export const LEGAL = {
   companyNumber: "15418196",
   address: "Covent Garden, 71-75 Shelton Street, London, WC2H 9JQ, UK",
   companyEmail: "contact@blissfulplan.com",
-  lastUpdated: "2026-11-09",
+  lastUpdated: "2026-12-30",
 } as const;
 
 export type Interval = "month" | "year";
@@ -47,7 +47,7 @@ export interface Plan {
   competitors: number;
   /** SaaS demo videos per month (web or mobile app). */
   demoVideos: number;
-  /** Public API keys and webhooks. */
+  /** Public API keys and webhooks, and AI assistants (MCP). */
   api: boolean;
   /** Sprint campaigns and hook variants (paid plans). */
   hookVariants: boolean;

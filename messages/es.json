@@ -131,7 +131,7 @@
       },
       "export": {
         "title": "Planifica y publica automáticamente",
-        "body": "ContentArc convierte cada campaña en un plan de contenido ajustado a la zona horaria de tu audiencia, revisa los solapamientos, diseña tus carruseles e historias con ilustraciones de IA y muestra una vista previa de cada publicación; después publica las que apruebas en LinkedIn, X, Facebook, Instagram, Threads, Bluesky y Pinterest. ¿Prefieres tus herramientas? Exporta todo en Markdown o CSV."
+        "body": "ContentArc convierte cada campaña en un plan de contenido ajustado a la zona horaria de tu audiencia, revisa los solapamientos, diseña tus carruseles e historias con ilustraciones de IA y muestra una vista previa de cada publicación; después publica las que apruebas en LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok y YouTube. ¿Prefieres tus herramientas? Exporta todo en Markdown o CSV."
       },
       "languages": {
         "title": "10 idiomas",
@@ -175,11 +175,11 @@
       "q1": "¿Qué recibo exactamente en una campaña?",
       "a1": "{pieces} piezas construidas en torno a una idea: 1 guion de YouTube, 5 guiones de vídeo corto, 3 posts de LinkedIn, 4 posts e hilos de X, 2 carruseles, 3 secuencias de stories de Instagram y 2 newsletters, además de una estrategia de palabras clave SEO para toda la campaña.",
       "q2": "¿ContentArc publica en mis cuentas sociales?",
-      "a2": "Sí, en los planes de pago. Conecta tus cuentas una vez, crea un plan de contenido para una campaña y ContentArc publica las publicaciones que apruebas en LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok y YouTube en los mejores momentos para tu audiencia: publicaciones, carruseles e historias diseñados con tu kit de marca e ilustraciones con IA, y vídeos creados a partir de tus guiones (voz en off con IA, imágenes de stock, subtítulos). Ves una vista previa de cada publicación tal como aparecerá, y nada sale sin tu aprobación. Las newsletters se planifican en tu calendario para que las envíes; también puedes copiar o exportar cualquier pieza.",
+      "a2": "Sí, en los planes de pago. Conecta tus cuentas una vez, crea un plan de contenido para una campaña y ContentArc publica las publicaciones que apruebas en LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok y YouTube en los mejores momentos para tu audiencia: publicaciones, carruseles e historias diseñados con tu kit de marca e ilustraciones con IA, y vídeos creados a partir de tus guiones (voz en off con IA, imágenes de stock, subtítulos). Ves una vista previa de cada publicación tal como aparecerá, y nada sale sin tu aprobación. Las newsletters salen desde tu propia herramienta de email (por ejemplo Brevo, Mailchimp, MailerLite, Kit o beehiiv); también puedes copiar o exportar cualquier pieza.",
       "q3": "¿Hay un plan gratuito?",
       "a3": "Sí. El plan gratuito incluye 1 campaña al mes y 1 producto, sin tarjeta de crédito. Mejora tu plan cuando necesites más.",
       "q4": "¿Qué IA usa ContentArc?",
-      "a4": "ContentArc usa modelos de lenguaje líderes (incluido Anthropic Claude) y les pide resultados estructurados y nativos de cada plataforma, que se revisan antes de llegar a ti.",
+      "a4": "ContentArc usa modelos de lenguaje líderes y les pide resultados estructurados y nativos de cada plataforma, que se revisan antes de llegar a ti.",
       "q5": "¿De quién es el contenido?",
       "a5": "Tuyo. Todo lo que creas en ContentArc es tuyo para publicar, editar y reutilizar. Como con cualquier texto asistido por IA, revisa cada pieza antes de publicarla. Consulta nuestros <terms>términos</terms>.",
       "q6": "¿Qué idiomas se admiten?",
@@ -197,7 +197,9 @@
       "q12": "¿Cómo funciona la vigilancia de nicho y competidores?",
       "a12": "Describe tu nicho y añade los competidores que quieres seguir. Cada semana ContentArc investiga qué está llamando la atención y resume los ganchos, formatos y temas que funcionan, con enlaces a sus fuentes. Nunca copia las publicaciones de nadie: tú eliges qué hallazgos inspiran tu próxima campaña.",
       "q13": "¿Hay una API?",
-      "a13": "Sí, en Publisher y Enterprise. Crea claves de API en la app para iniciar campañas y leer publicaciones y analíticas desde Zapier, Make o tu propio código, y añade webhooks para saber cuándo una campaña está lista o cuándo una publicación sale o falla."
+      "a13": "Sí, en Publisher y Enterprise. Crea claves de API en la app para iniciar campañas y leer publicaciones y analíticas desde Zapier, Make o tu propio código, y añade webhooks para saber cuándo una campaña está lista o cuándo una publicación sale o falla. Con la API también puedes editar, programar y desprogramar publicaciones, y crear sus vídeos.",
+      "q14": "¿Puedo usar ContentArc desde mi asistente de IA?",
+      "a14": "Sí, en Publisher y Enterprise, con cualquier asistente compatible con MCP, como Claude o Cursor. Añade la dirección de ContentArc al asistente, inicia sesión y permítelo. Podrá leer tus productos, campañas y resultados, escribir campañas, editar y programar publicaciones y crear vídeos, dentro de los límites de tu plan. Como puede programar publicaciones en tus cuentas sociales, conecta solo asistentes de confianza. Puedes desconectarlo en cualquier momento."
     },
     "final": {
       "title": "Tu próxima idea merece más que una publicación.",
@@ -230,7 +232,7 @@
       },
       "api": {
         "title": "API y webhooks",
-        "body": "Inicia una campaña desde Zapier, Make o tu propio código cuando lanzas una función o publicas un artículo, y recibe un aviso cuando las publicaciones salen."
+        "body": "Inicia una campaña desde Zapier, Make o tu propio código cuando lanzas una función o publicas un artículo, y recibe un aviso cuando las publicaciones salen. Con la API también puedes editar, programar y desprogramar publicaciones, y crear sus vídeos."
       },
       "sprint": {
         "title": "Campañas Sprint",
@@ -238,7 +240,11 @@
       },
       "hooks": {
         "title": "Variantes de gancho",
-        "body": "Sube una grabación corta de tu app y obtén de 3 a 10 vídeos verticales, cada uno con un clip de reacción y un gancho distinto. Publica uno o dos al día y quédate con lo que despega. Los clips de reacción vienen de tus subidas, de vídeos de stock gratuitos o de la IA (desde Publisher)."
+        "body": "Sube una grabación corta de tu app y obtén de 3 a 10 vídeos verticales, cada uno con un clip de reacción y un gancho distinto. Publica uno o dos al día y quédate con lo que despega. Los clips de reacción vienen de tus subidas, de vídeos de stock gratuitos o de la IA (desde Publisher). Cuando hay suficientes variantes publicadas, ContentArc las compara y te dice qué gancho gana."
+      },
+      "assistant": {
+        "title": "Conexión con asistentes de IA",
+        "body": "Trabaja desde Claude, Cursor u otro asistente compatible con MCP: pídele que escriba una campaña, programe publicaciones, cree un vídeo o lea tus resultados. Inicias sesión y lo permites, sin claves que copiar, y lo desconectas cuando quieras."
       }
     }
   },
@@ -283,7 +289,7 @@
       "export": "Exportación Markdown y CSV",
       "languages": "Contenido en 10 idiomas",
       "priority": "Soporte prioritario",
-      "publishing": "{count, plural, =0 {Copiar y exportar (sin publicación automática)} one {Publicación automática de # marca en 7 redes} other {Publicación automática de # marcas en 7 redes}}",
+      "publishing": "{count, plural, =0 {Copiar y exportar (sin publicación automática)} one {Publicación automática de # marca en 9 redes} other {Publicación automática de # marcas en 9 redes}}",
       "images": "{count, plural, =0 {Solo visuales de plantilla} other {# imágenes IA / mes}}",
       "videos": "{count, plural, =0 {Sin vídeo IA} other {# min de vídeo IA / mes (a partir de tus guiones)}}",
       "team": "{count, plural, one {# compañero (editor o revisor)} other {# compañeros (editores o revisores)}}",
@@ -296,7 +302,8 @@
       "sprint": "Campañas Sprint (3–7 días) con protección de cuentas",
       "hookVariants": "Variantes de gancho: muchos vídeos cortos a partir de una sola grabación de la app",
       "aiReactions": "Clips de reacción con IA para las variantes de gancho",
-      "premiumVoices": "Voces prémium de ElevenLabs para los vídeos"
+      "premiumVoices": "Voces prémium de ElevenLabs para los vídeos",
+      "mcp": "Conecta asistentes de IA como Claude o Cursor (MCP)"
     }
   },
   "help": {
@@ -317,7 +324,9 @@
       "history": "Historial y reciclaje",
       "insights": "Vigilancia de nicho y competidores",
       "demo-videos": "Vídeos demo de SaaS",
-      "api": "API y webhooks"
+      "api": "API y webhooks",
+      "hook-variants": "Sprints y variantes de gancho",
+      "assistant": "Asistentes de IA (MCP)"
     },
     "blocks": [
       {
@@ -391,12 +400,12 @@
         "t": "ol",
         "x": [
           "**Revisa y pule** las {pieces} piezas en las pestañas de formato. Edita lo que quieras, usa el **Copilot** y marca las buenas como **Listas**. Carruseles, historias, vídeos y newsletters son **guiones**: su texto indica qué mostrar y tus seguidores ven el resultado diseñado, nunca las instrucciones.",
-          "**Conecta tus cuentas sociales** una vez por marca en **Cuentas sociales** (planes de pago): LinkedIn, X, Facebook, Instagram, Threads, Bluesky y Pinterest.",
-          "**Crea el plan de contenido** (7, 14 o 28 días). ContentArc fecha cada pieza en un orden estratégico, en buenas horas para cada red y en la **zona horaria de tu audiencia** (deducida de tu Brand Brain o elegida por ti). Ajusta los horarios por canal, haz clic en una fecha para mover una publicación y usa **Corregir automáticamente** cuando dos publicaciones compitan en la misma red.",
+          "**Conecta tus cuentas sociales** una vez por marca en **Cuentas sociales** (planes de pago): LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok y YouTube.",
+          "**Crea el plan de contenido** (7, 14 o 28 días, o un **Sprint** de 3 a 7 días). ContentArc fecha cada pieza en un orden estratégico, en buenas horas para cada red y en la **zona horaria de tu audiencia** (deducida de tu Brand Brain o elegida por ti). Ajusta los horarios por canal, haz clic en una fecha para mover una publicación y usa **Corregir automáticamente** cuando dos publicaciones compitan en la misma red.",
           "**Prepara los visuales**: los carruseles e historias se diseñan automáticamente con tu estilo, con una ilustración de IA en cada diapositiva. En el editor, edita cualquier diapositiva y pulsa **Crear imagen** para generarla a partir de su descripción o su texto, o sube tus propias imágenes. Añade una imagen de IA o tu foto para las publicaciones de Instagram y Pinterest.",
           "**Aprueba y programa**: revisa la **Vista previa publicada** (el texto y las imágenes exactos que recibe cada red) y aprueba una publicación a la vez, o **Aprobar y programar todo** en el plan. Nada se publica antes de que apruebes; puedes activar la aprobación automática al crear el plan.",
-          "**Sigue en el Calendario**: mueve publicaciones arrastrando, abre los enlaces y reprograma lo que haya fallado (también recibes un email).",
-          "Los vídeos y newsletters quedan en tu calendario como recordatorio: grábalos o envíalos tú, o **Exporta** la campaña."
+          "**Sigue en el Calendario**: mueve publicaciones arrastrando, abre los enlaces y reprograma lo que haya fallado (también recibes un email). Se abre en la semana actual; en el móvil muestra tus publicaciones día a día.",
+          "**Vídeos y newsletters**: crea un vídeo a partir de su guion (voz en off con IA, imágenes de stock, subtítulos) o grábalo tú. Conecta tu herramienta de email en **Cuentas sociales → Newsletter** (Brevo, Mailchimp, MailerLite, Kit, SendFox, Lumail o beehiiv) y ContentArc envía las newsletters que apruebas. Hasta entonces quedan en tu calendario como recordatorio."
         ]
       },
       {
@@ -419,7 +428,7 @@
       },
       {
         "t": "p",
-        "x": "En los planes de pago, ContentArc publica por ti. Conecta una vez las cuentas de cada marca en **Cuentas sociales**. En una campaña, crea un **plan de contenido**: ContentArc fecha cada pieza en buenas horas para cada red, en la zona horaria de tu audiencia, y señala los solapamientos. Añade una imagen de IA (o la tuya) donde haga falta, revisa la vista previa de cada publicación y **aprueba y programa**, o activa la aprobación automática. Sigue y mueve todo en el **Calendario**; recibes un correo si una publicación falla. Los vídeos y newsletters quedan planificados para que los publiques tú. También puedes copiar una pieza con un clic, copiar su gancho de DM o usar **Exportar** para descargar:"
+        "x": "En los planes de pago, ContentArc publica por ti. Conecta una vez las cuentas de cada marca en **Cuentas sociales**. En una campaña, crea un **plan de contenido**: ContentArc fecha cada pieza en buenas horas para cada red, en la zona horaria de tu audiencia, y señala los solapamientos. Añade una imagen de IA (o la tuya) donde haga falta, revisa la vista previa de cada publicación y **aprueba y programa**, o activa la aprobación automática. Sigue y mueve todo en el **Calendario**; recibes un correo si una publicación falla. Las newsletters salen desde tu herramienta de email en cuanto la conectas. También puedes copiar una pieza con un clic, copiar su gancho de DM o usar **Exportar** para descargar:"
       },
       {
         "t": "ul",
@@ -497,12 +506,46 @@
       },
       {
         "t": "h2",
+        "id": "hook-variants",
+        "x": "Sprints y variantes de gancho"
+      },
+      {
+        "t": "p",
+        "x": "**Sprint** (planes de pago) concentra una campaña en 3 a 7 días para probar ideas rápido. Elígelo como ritmo de tu plan de contenido. ContentArc mantiene cada cuenta dentro de límites seguros, avisa de publicaciones casi idénticas antes de empezar y pausa una cuenta unas horas si una red indica que publica demasiado."
+      },
+      {
+        "t": "p",
+        "x": "**Variantes de gancho** (planes de pago): en una campaña, abre las variantes de gancho y sube una grabación corta de tu app. Obtienes de 3 a 10 vídeos verticales, cada uno con un inicio distinto. Cuando hay suficientes publicados desde hace un tiempo, ContentArc compara sus visualizaciones y señala un ganador; después puedes crear más como ese o volver a publicarlo."
+      },
+      {
+        "t": "h2",
         "id": "api",
         "x": "API y webhooks"
       },
       {
         "t": "p",
-        "x": "En Publisher y Enterprise, abre **Desarrolladores** desde el menú de la cuenta para crear claves de API y webhooks. Con una clave, tus herramientas pueden iniciar una campaña (a partir de una idea o de la dirección de un artículo), seguir su progreso y leer publicaciones y analíticas. Los webhooks avisan a tus herramientas cuando una campaña está lista y cuando una publicación sale o falla; cada envío va firmado para que puedas comprobar que viene de ContentArc. La referencia completa está en la app."
+        "x": "En Publisher y Enterprise, abre **Desarrolladores** desde el menú de la cuenta para crear claves de API y webhooks. Con una clave, tus herramientas pueden iniciar una campaña (a partir de una idea o de la dirección de un artículo), seguir su progreso y leer publicaciones y analíticas. Con la API también puedes editar, programar y desprogramar publicaciones, y crear sus vídeos. Los webhooks avisan a tus herramientas cuando una campaña está lista y cuando una publicación sale o falla; cada envío va firmado para que puedas comprobar que viene de ContentArc. La referencia completa está en la app."
+      },
+      {
+        "t": "h2",
+        "id": "assistant",
+        "x": "Asistentes de IA (MCP)"
+      },
+      {
+        "t": "p",
+        "x": "En Publisher y Enterprise, un asistente de IA compatible con MCP (como Claude o Cursor) puede trabajar en ContentArc por ti."
+      },
+      {
+        "t": "ol",
+        "x": [
+          "En tu asistente, añade un conector (o servidor MCP) con esta dirección: **https://app.contentarc.app/api/mcp**",
+          "ContentArc se abre en tu navegador. Inicia sesión, comprueba qué aplicación lo pide y haz clic en **Permitir**.",
+          "Pide lo que necesites, por ejemplo: «Escribe una campaña sobre este artículo» o «¿Qué publicaciones funcionaron mejor este mes?»"
+        ]
+      },
+      {
+        "t": "p",
+        "x": "El asistente usa los límites de tu plan y puede programar publicaciones en tus cuentas sociales, así que conecta solo aplicaciones de confianza. Consulta y desconecta tus aplicaciones en **Desarrolladores**. Las herramientas que no pueden abrir una página de inicio de sesión pueden usar una clave de API."
       },
       {
         "t": "h2",
@@ -609,7 +652,8 @@
           "**Clics en enlaces**: si activas el seguimiento de clics, el número de clics en cada enlace corto y la hora del último clic. No guardamos quién hizo clic.",
           "**Vigilancia de nicho y competidores**: la descripción de tu nicho, los competidores que eliges seguir (nombres, sitios web o usuarios públicos) y los informes elaborados a partir de páginas web públicas.",
           "**Vídeos demo de SaaS**: la dirección de tu app o la build que subes, la cuenta de prueba que facilitas (guardada cifrada), el storyboard y las capturas de pantalla, grabaciones y vídeos realizados de tu app.",
-          "**API y webhooks**: una huella de cada clave de API (nunca la clave en sí), las direcciones de tus webhooks y un registro de sus envíos."
+          "**API y webhooks**: una huella de cada clave de API (nunca la clave en sí), las direcciones de tus webhooks y un registro de sus envíos.",
+          "**Aplicaciones conectadas**: cuando das acceso a tu cuenta a un asistente de IA u otra aplicación, su nombre, la fecha de conexión y de último uso, y huellas de sus códigos de acceso (nunca los propios códigos)."
         ]
       },
       {
@@ -648,6 +692,7 @@
           "**Brevo**: correos transaccionales, gestión de contactos y (si lo aceptaste) newsletters.",
           "**Proveedores de modelos de IA** (como Anthropic, OpenAI, Google o DeepSeek): los datos de tu producto y tus ideas de campaña se envían al modelo que genera o reescribe tu contenido. Usamos sus API empresariales; cómo trata cada proveedor los datos de la API se indica en sus propios términos.",
           "**Upload-Post**: publica las publicaciones que apruebas en las cuentas sociales que conectas y conserva el acceso que concedes a esas cuentas.",
+          "**Tu herramienta de newsletters** (Brevo, Mailchimp, MailerLite, Kit, SendFox, Lumail o beehiiv): si conectas una, las newsletters que apruebas se envían a ella con una clave de API que guardamos cifrada. Tus suscriptores permanecen en esa herramienta.",
           "**Proveedores de modelos de imagen** (como Black Forest Labs, Ideogram, OpenAI, Google o Cloudflare Workers AI): se les envía una descripción en texto de la imagen, escrita a partir de tu publicación o diapositiva, para generar las imágenes.",
           "**Proveedores de fotos de stock** (como Pexels, Pixabay o Unsplash): cuando eliges fotos de stock, se envían unas palabras de búsqueda escritas a partir de tu publicación o diapositiva para encontrar fotos. No se envían datos personales.",
           "**Otras vías de publicación**: según cómo conectes una cuenta, las publicaciones salen directamente a través de la API de la red (Meta para Facebook e Instagram, Threads, Bluesky) o a través de Zernio o Buffer, que entonces guardan el acceso que concedes.",
@@ -655,7 +700,8 @@
           "**Appetize**: ejecuta los dispositivos Android y iPhone alojados para los vídeos demo móviles, con la build que subes.",
           "**Shotstack**: monta los vídeos a partir de guiones, capturas de pantalla y grabaciones. Las voces en off las genera un proveedor de texto a voz con IA (como OpenAI).",
           "**Proveedores de vídeo y voz con IA** (como fal.ai, Hugging Face, LTX, Google Gemini, ElevenLabs o Microsoft Azure): se envía un texto breve que describe un clip de reacción, o las líneas del guion de un vídeo, para generar clips de vídeo o locuciones. Las grabaciones y clips de reacción que subes se guardan en Supabase y se envían al renderizador de vídeo (el servicio FFmpeg de Upload-Post o Shotstack).",
-          "**Búsqueda web**: la vigilancia de nicho y competidores usa la búsqueda web de un proveedor de modelos de IA (como Anthropic). Recibe la descripción de tu nicho y los competidores que sigues, no los datos de tu cuenta."
+          "**Búsqueda web**: la vigilancia de nicho y competidores usa la búsqueda web de un proveedor de modelos de IA (como Anthropic). Recibe la descripción de tu nicho y los competidores que sigues, no los datos de tu cuenta.",
+          "**Aplicaciones que conectas**: un asistente de IA u otra aplicación a la que des permiso puede leer tus productos, campañas, publicaciones y resultados. Los recibe a petición tuya, y el uso que haga de ellos se rige por las condiciones y la política de privacidad de su proveedor."
         ]
       },
       {
@@ -751,6 +797,10 @@
       {
         "t": "p",
         "x": "**API.** Mantén en secreto tus claves de API: cualquiera que tenga una clave puede actuar en tu cuenta dentro de tu plan. Podemos limitar el número de solicitudes y suspender las claves que se usen de forma abusiva. Los webhooks se envían en la medida de lo posible, con reintentos."
+      },
+      {
+        "t": "p",
+        "x": "**Aplicaciones conectadas.** Si das acceso a tu cuenta a un asistente de IA u otra aplicación, podrá actuar por ti dentro de tu plan, incluso programar publicaciones en tus cuentas sociales. Esas acciones se consideran tuyas: conecta solo aplicaciones de confianza y desconéctalas en la app cuando ya no las necesites."
       },
       {
         "t": "h2",

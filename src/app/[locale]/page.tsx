@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import {
   AtSignIcon,
   BarChart3Icon,
+  BotIcon,
   BrainIcon,
   BriefcaseBusinessIcon,
   CheckIcon,
@@ -64,13 +65,14 @@ const GROWTH = [
   { key: "insights", icon: RadarIcon },
   { key: "history", icon: HistoryIcon },
   { key: "links", icon: Link2Icon },
+  { key: "assistant", icon: BotIcon },
   { key: "api", icon: WebhookIcon },
   { key: "sprint", icon: ZapIcon },
   { key: "hooks", icon: FilmIcon },
 ] as const;
 
 const AUDIENCES = ["ebook", "saas", "digital", "brands"] as const;
-const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] as const;
+const FAQ_KEYS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] as const;
 
 export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale: raw } = await params;

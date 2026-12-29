@@ -34,7 +34,7 @@ export function PageHero({
   return (
     <header className="glow">
       <div className={cn("mx-auto px-4 pt-16 pb-10 sm:px-6", wide ? "max-w-6xl" : "max-w-3xl")}>
-        <h1 className="text-4xl font-bold sm:text-5xl">{title}</h1>
+        <h1 className="text-4xl font-bold break-words max-sm:hyphens-auto sm:text-5xl">{title}</h1>
         {intro && <p className="text-muted mt-4 text-lg">{intro}</p>}
         {meta && <p className="text-muted mt-3 text-sm">{meta}</p>}
       </div>

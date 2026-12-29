@@ -63,7 +63,7 @@ export function Pricing() {
             ...(plan.analytics === "advanced" ? [t("features.analyticsAdvanced")] : plan.analytics === "basic" ? [t("features.analytics")] : []),
             ...(plan.trendReports > 0 ? [t("features.trends", { reports: num(plan.trendReports), competitors: num(plan.competitors) })] : []),
             ...(plan.demoVideos > 0 ? [t("features.demos", { count: plan.demoVideos })] : []),
-            ...(plan.api ? [t("features.api")] : []),
+            ...(plan.api ? [t("features.api"), t("features.mcp")] : []),
             ...(plan.hookVariants ? [t("features.sprint"), t("features.hookVariants")] : []),
             ...(plan.premiumVideo ? [t("features.aiReactions"), t("features.premiumVoices")] : []),
             t("features.history"),

@@ -131,7 +131,7 @@
       },
       "export": {
         "title": "Planen & automatisch veröffentlichen",
-        "body": "ContentArc macht aus jeder Kampagne einen Content-Plan, getimt für die Zeitzone deiner Zielgruppe, prüft Überschneidungen, gestaltet deine Karussells und Storys mit KI-Illustrationen und zeigt eine Vorschau jedes Beitrags – dann veröffentlicht es die freigegebenen auf LinkedIn, X, Facebook, Instagram, Threads, Bluesky und Pinterest. Lieber eigene Tools? Exportiere alles als Markdown oder CSV."
+        "body": "ContentArc macht aus jeder Kampagne einen Content-Plan, getimt für die Zeitzone deiner Zielgruppe, prüft Überschneidungen, gestaltet deine Karussells und Storys mit KI-Illustrationen und zeigt eine Vorschau jedes Beitrags – dann veröffentlicht es die freigegebenen auf LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok und YouTube. Lieber eigene Tools? Exportiere alles als Markdown oder CSV."
       },
       "languages": {
         "title": "10 Sprachen",
@@ -175,11 +175,11 @@
       "q1": "Was genau bekomme ich pro Kampagne?",
       "a1": "{pieces} Inhalte rund um eine Idee: 1 YouTube-Skript, 5 Kurzvideo-Skripte, 3 LinkedIn-Posts, 4 X-Posts und Threads, 2 Karussells, 3 Instagram-Story-Sequenzen und 2 Newsletter, plus eine SEO-Keyword-Strategie für die ganze Kampagne.",
       "q2": "Veröffentlicht ContentArc auf meinen Social-Konten?",
-      "a2": "Ja, in den bezahlten Plänen. Verbinde deine Konten einmal, erstelle einen Content-Plan für eine Kampagne, und ContentArc veröffentlicht die Beiträge, die du freigibst, auf LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok und YouTube zu den besten Zeiten für dein Publikum: Beiträge, Karussells und Stories im Design deines Brand Kits mit KI-Illustrationen sowie Videos aus deinen Skripten (KI-Voice-over, Stock-Material, Untertitel). Du siehst eine Vorschau jedes Beitrags genau so, wie er erscheint, und nichts geht ohne deine Freigabe raus. Newsletter werden in deinem Kalender geplant, damit du sie versendest; du kannst auch jedes Stück kopieren oder exportieren.",
+      "a2": "Ja, in den bezahlten Plänen. Verbinde deine Konten einmal, erstelle einen Content-Plan für eine Kampagne, und ContentArc veröffentlicht die Beiträge, die du freigibst, auf LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok und YouTube zu den besten Zeiten für dein Publikum: Beiträge, Karussells und Stories im Design deines Brand Kits mit KI-Illustrationen sowie Videos aus deinen Skripten (KI-Voice-over, Stock-Material, Untertitel). Du siehst eine Vorschau jedes Beitrags genau so, wie er erscheint, und nichts geht ohne deine Freigabe raus. Newsletter gehen über dein eigenes E-Mail-Tool raus (zum Beispiel Brevo, Mailchimp, MailerLite, Kit oder beehiiv); du kannst auch jedes Stück kopieren oder exportieren.",
       "q3": "Gibt es einen kostenlosen Tarif?",
       "a3": "Ja. Der kostenlose Tarif umfasst 1 Kampagne pro Monat und 1 Produkt, ohne Kreditkarte. Upgrade, wann immer du mehr brauchst.",
       "q4": "Welche KI steckt hinter ContentArc?",
-      "a4": "ContentArc nutzt führende große Sprachmodelle (darunter Anthropic Claude) und fordert strukturierte, plattformgerechte Ergebnisse an, die geprüft werden, bevor sie dich erreichen.",
+      "a4": "ContentArc nutzt führende große Sprachmodelle und fordert strukturierte, plattformgerechte Ergebnisse an, die geprüft werden, bevor sie dich erreichen.",
       "q5": "Wem gehören die Inhalte?",
       "a5": "Dir. Alles, was du in ContentArc erstellst, gehört dir: veröffentlichen, bearbeiten, wiederverwenden. Wie bei jedem KI-gestützten Text solltest du jeden Inhalt vor der Veröffentlichung prüfen. Siehe unsere <terms>Nutzungsbedingungen</terms>.",
       "q6": "Welche Sprachen werden unterstützt?",
@@ -197,7 +197,9 @@
       "q12": "Wie funktioniert die Nischen- und Wettbewerbsbeobachtung?",
       "a12": "Beschreiben Sie Ihre Nische und fügen Sie die Wettbewerber hinzu, denen Sie folgen möchten. Jede Woche recherchiert ContentArc, was dort Aufmerksamkeit bekommt, und fasst Hooks, Formate und Themen zusammen, die funktionieren, mit Links zu den Quellen. Es kopiert nie Beiträge anderer: Sie entscheiden, welche Erkenntnisse Ihre nächste Kampagne inspirieren.",
       "q13": "Gibt es eine API?",
-      "a13": "Ja, mit Publisher und Enterprise. Erstellen Sie in der App API-Schlüssel, um aus Zapier, Make oder Ihrem eigenen Code Kampagnen zu starten und Beiträge und Analysen abzurufen, und fügen Sie Webhooks hinzu, die melden, wenn eine Kampagne fertig ist oder ein Beitrag veröffentlicht wurde oder fehlgeschlagen ist."
+      "a13": "Ja, mit Publisher und Enterprise. Erstellen Sie in der App API-Schlüssel, um aus Zapier, Make oder Ihrem eigenen Code Kampagnen zu starten und Beiträge und Analysen abzurufen, und fügen Sie Webhooks hinzu, die melden, wenn eine Kampagne fertig ist oder ein Beitrag veröffentlicht wurde oder fehlgeschlagen ist. Über die API lassen sich auch Beiträge bearbeiten, planen und wieder ausplanen sowie ihre Videos erstellen.",
+      "q14": "Kann ich ContentArc aus meinem KI-Assistenten nutzen?",
+      "a14": "Ja, mit Publisher und Enterprise und jedem Assistenten, der MCP unterstützt, etwa Claude oder Cursor. Fügen Sie die Adresse von ContentArc im Assistenten hinzu, melden Sie sich an und erlauben Sie den Zugriff. Danach kann er Ihre Produkte, Kampagnen und Ergebnisse lesen, Kampagnen schreiben, Beiträge bearbeiten und planen sowie Videos erstellen, im Rahmen Ihres Tarifs. Da er Beiträge auf Ihren Social-Konten planen kann, verbinden Sie nur Assistenten, denen Sie vertrauen. Sie können ihn jederzeit trennen."
     },
     "final": {
       "title": "Deine nächste Idee verdient mehr als einen Post.",
@@ -230,7 +232,7 @@
       },
       "api": {
         "title": "API & Webhooks",
-        "body": "Starten Sie eine Kampagne aus Zapier, Make oder Ihrem eigenen Code, wenn Sie ein Feature liefern oder einen Artikel veröffentlichen, und werden Sie benachrichtigt, wenn Beiträge live gehen."
+        "body": "Starten Sie eine Kampagne aus Zapier, Make oder Ihrem eigenen Code, wenn Sie ein Feature liefern oder einen Artikel veröffentlichen, und werden Sie benachrichtigt, wenn Beiträge live gehen. Über die API lassen sich auch Beiträge bearbeiten, planen und wieder ausplanen sowie ihre Videos erstellen."
       },
       "sprint": {
         "title": "Sprint-Kampagnen",
@@ -238,7 +240,11 @@
       },
       "hooks": {
         "title": "Hook-Varianten",
-        "body": "Laden Sie eine kurze Aufnahme Ihrer App hoch und erhalten Sie 3 bis 10 Hochformat-Videos, die jeweils mit einem Reaktionsclip und einem anderen Hook beginnen. Posten Sie ein bis zwei pro Tag und behalten Sie, was zündet. Reaktionsclips stammen aus Ihren Uploads, kostenlosem Stock-Material oder KI (ab Publisher)."
+        "body": "Laden Sie eine kurze Aufnahme Ihrer App hoch und erhalten Sie 3 bis 10 Hochformat-Videos, die jeweils mit einem Reaktionsclip und einem anderen Hook beginnen. Posten Sie ein bis zwei pro Tag und behalten Sie, was zündet. Reaktionsclips stammen aus Ihren Uploads, kostenlosem Stock-Material oder KI (ab Publisher). Sind genug Varianten online, vergleicht ContentArc sie und nennt Ihnen den besten Hook."
+      },
+      "assistant": {
+        "title": "Anbindung an KI-Assistenten",
+        "body": "Arbeiten Sie aus Claude, Cursor oder einem anderen Assistenten mit MCP-Unterstützung: Lassen Sie ihn eine Kampagne schreiben, Beiträge planen, ein Video erstellen oder Ihre Ergebnisse lesen. Sie melden sich an und erlauben den Zugriff, ganz ohne Schlüssel, und trennen ihn jederzeit wieder."
       }
     }
   },
@@ -283,7 +289,7 @@
       "export": "Markdown- & CSV-Export",
       "languages": "Inhalte in 10 Sprachen",
       "priority": "Priorisierter Support",
-      "publishing": "{count, plural, =0 {Kopieren & Export (ohne Auto-Veröffentlichung)} one {Auto-Veröffentlichung für # Marke auf 7 Netzwerken} other {Auto-Veröffentlichung für # Marken auf 7 Netzwerken}}",
+      "publishing": "{count, plural, =0 {Kopieren & Export (ohne Auto-Veröffentlichung)} one {Auto-Veröffentlichung für # Marke auf 9 Netzwerken} other {Auto-Veröffentlichung für # Marken auf 9 Netzwerken}}",
       "images": "{count, plural, =0 {Nur Vorlagen-Grafiken} other {# KI-Bilder / Monat}}",
       "videos": "{count, plural, =0 {Kein KI-Video} other {# Min. KI-Video / Monat (aus deinen Skripten)}}",
       "team": "{count, plural, one {# Teammitglied (Editor oder Prüfer)} other {# Teammitglieder (Editoren oder Prüfer)}}",
@@ -296,7 +302,8 @@
       "sprint": "Sprint-Kampagnen (3–7 Tage) mit Kontoschutz",
       "hookVariants": "Hook-Varianten: viele Kurzvideos aus einer App-Aufnahme",
       "aiReactions": "KI-Reaktionsclips für Hook-Varianten",
-      "premiumVoices": "Premium-Stimmen von ElevenLabs für Videos"
+      "premiumVoices": "Premium-Stimmen von ElevenLabs für Videos",
+      "mcp": "KI-Assistenten wie Claude oder Cursor anbinden (MCP)"
     }
   },
   "help": {
@@ -317,7 +324,9 @@
       "history": "Verlauf & Wiederverwendung",
       "insights": "Nischen- & Wettbewerbsbeobachtung",
       "demo-videos": "SaaS-Demovideos",
-      "api": "API & Webhooks"
+      "api": "API & Webhooks",
+      "hook-variants": "Sprints & Hook-Varianten",
+      "assistant": "KI-Assistenten (MCP)"
     },
     "blocks": [
       {
@@ -391,12 +400,12 @@
         "t": "ol",
         "x": [
           "**Prüfen und verfeinern** Sie die {pieces} Inhalte in den Format-Tabs. Bearbeiten Sie alles, nutzen Sie den **Copilot** und markieren Sie gute Inhalte als **Bereit**. Karussells, Stories, Videos und Newsletter sind **Skripte**: Ihr Text beschreibt, was zu zeigen ist; Ihre Follower sehen das gestaltete Ergebnis, nie die Anweisungen.",
-          "**Verbinden Sie Ihre Social-Konten** einmal pro Marke unter **Social-Konten** (bezahlte Tarife): LinkedIn, X, Facebook, Instagram, Threads, Bluesky und Pinterest.",
-          "**Erstelle den Content-Plan** (7, 14 oder 28 Tage). ContentArc terminiert jeden Inhalt in strategischer Reihenfolge zu guten Zeiten pro Netzwerk, in der **Zeitzone deiner Zielgruppe** (aus deinem Brand Brain abgeleitet oder von dir gewählt). Passe die Posting-Zeiten pro Kanal an, klicke auf ein Datum, um einen Beitrag zu verschieben, und nutze **Automatisch beheben**, wenn zwei Beiträge im selben Netzwerk konkurrieren würden.",
+          "**Verbinden Sie Ihre Social-Konten** einmal pro Marke unter **Social-Konten** (bezahlte Tarife): LinkedIn, X, Facebook, Instagram, Threads, Bluesky, Pinterest, TikTok und YouTube.",
+          "**Erstelle den Content-Plan** (7, 14 oder 28 Tage oder ein **Sprint** von 3 bis 7 Tagen). ContentArc terminiert jeden Inhalt in strategischer Reihenfolge zu guten Zeiten pro Netzwerk, in der **Zeitzone deiner Zielgruppe** (aus deinem Brand Brain abgeleitet oder von dir gewählt). Passe die Posting-Zeiten pro Kanal an, klicke auf ein Datum, um einen Beitrag zu verschieben, und nutze **Automatisch beheben**, wenn zwei Beiträge im selben Netzwerk konkurrieren würden.",
           "**Bereite die Visuals vor**: Karussells und Storys werden automatisch in deinem Markenstil gestaltet, mit einer KI-Illustration auf jeder Folie. Bearbeite im Folien-Editor jede Folie und klicke auf **Bild erstellen**, um ihr Bild aus Beschreibung oder Text zu erzeugen, oder lade eigene Bilder hoch. Füge für Instagram- und Pinterest-Beiträge ein KI-Bild oder dein eigenes Foto hinzu.",
           "**Freigeben und planen**: prüfe die **Vorschau wie veröffentlicht** (genau der Text und die Bilder, die jedes Netzwerk erhält), dann gib einzeln frei oder nutze **Alle freigeben & planen** im Plan. Nichts wird vor deiner Freigabe veröffentlicht; die automatische Freigabe kannst du beim Erstellen des Plans aktivieren.",
-          "**Im Kalender verfolgen**: Beiträge per Drag & Drop verschieben, Live-Links öffnen und Fehlgeschlagenes neu planen (Sie erhalten auch eine E-Mail).",
-          "Videos und Newsletter bleiben als Erinnerung im Kalender: Nehmen Sie sie auf oder versenden Sie sie selbst, oder **exportieren** Sie die Kampagne."
+          "**Im Kalender verfolgen**: Beiträge per Drag & Drop verschieben, Live-Links öffnen und Fehlgeschlagenes neu planen (Sie erhalten auch eine E-Mail). Er öffnet sich in der aktuellen Woche; auf dem Handy listet er Ihre Beiträge Tag für Tag auf.",
+          "**Videos und Newsletter**: Erstellen Sie ein Video aus seinem Skript (KI-Voice-over, Stock-Material, Untertitel) oder nehmen Sie es selbst auf. Verbinden Sie Ihr E-Mail-Tool unter **Social-Konten → Newsletter** (Brevo, Mailchimp, MailerLite, Kit, SendFox, Lumail oder beehiiv), und ContentArc versendet die freigegebenen Newsletter. Bis dahin bleiben sie als Erinnerung im Kalender."
         ]
       },
       {
@@ -419,7 +428,7 @@
       },
       {
         "t": "p",
-        "x": "In bezahlten Plänen veröffentlicht ContentArc für dich. Verbinde die Konten jeder Marke einmal unter **Social-Konten**. Erstelle in einer Kampagne einen **Content-Plan**: ContentArc terminiert jeden Inhalt zu guten Zeiten pro Netzwerk in der Zeitzone deiner Zielgruppe und markiert Überschneidungen. Füge bei Bedarf ein KI-Bild (oder dein eigenes) hinzu, prüfe die Vorschau jedes Beitrags und **gib frei & plane**, oder aktiviere die automatische Freigabe. Verfolge und verschiebe alles im **Kalender**; bei einem Fehler bekommst du eine E-Mail. Videos und Newsletter werden für dich zum Selbstveröffentlichen geplant. Du kannst auch einen Inhalt mit einem Klick kopieren, seinen DM-Hook kopieren oder mit **Exportieren** herunterladen:"
+        "x": "In bezahlten Plänen veröffentlicht ContentArc für dich. Verbinde die Konten jeder Marke einmal unter **Social-Konten**. Erstelle in einer Kampagne einen **Content-Plan**: ContentArc terminiert jeden Inhalt zu guten Zeiten pro Netzwerk in der Zeitzone deiner Zielgruppe und markiert Überschneidungen. Füge bei Bedarf ein KI-Bild (oder dein eigenes) hinzu, prüfe die Vorschau jedes Beitrags und **gib frei & plane**, oder aktiviere die automatische Freigabe. Verfolge und verschiebe alles im **Kalender**; bei einem Fehler bekommst du eine E-Mail. Newsletter gehen über dein E-Mail-Tool raus, sobald es verbunden ist. Du kannst auch einen Inhalt mit einem Klick kopieren, seinen DM-Hook kopieren oder mit **Exportieren** herunterladen:"
       },
       {
         "t": "ul",
@@ -497,12 +506,46 @@
       },
       {
         "t": "h2",
+        "id": "hook-variants",
+        "x": "Sprints & Hook-Varianten"
+      },
+      {
+        "t": "p",
+        "x": "**Sprint** (bezahlte Tarife) packt eine Kampagne in 3 bis 7 Tage, um Ideen schnell zu testen. Wählen Sie ihn als Tempo Ihres Content-Plans. ContentArc hält jedes Konto in sicheren Grenzen, weist vor dem Start auf nahezu identische Beiträge hin und pausiert ein Konto für einige Stunden, wenn ein Netzwerk zu viele Beiträge meldet."
+      },
+      {
+        "t": "p",
+        "x": "**Hook-Varianten** (bezahlte Tarife): Öffnen Sie in einer Kampagne die Hook-Varianten und laden Sie eine kurze Aufnahme Ihrer App hoch. Sie erhalten 3 bis 10 Hochformat-Videos mit jeweils anderem Einstieg. Sind genug davon eine Weile online, vergleicht ContentArc die Aufrufe und nennt einen Sieger; danach können Sie ähnliche Videos erstellen oder ihn erneut posten."
+      },
+      {
+        "t": "h2",
         "id": "api",
         "x": "API & Webhooks"
       },
       {
         "t": "p",
-        "x": "Öffnen Sie mit Publisher und Enterprise **Entwickler** im Kontomenü, um API-Schlüssel und Webhooks zu erstellen. Mit einem Schlüssel können Ihre Tools eine Kampagne starten (aus einer Idee oder der Adresse eines Artikels), ihren Fortschritt verfolgen und Beiträge und Analysen abrufen. Webhooks melden Ihren Tools, wenn eine Kampagne fertig ist und wenn ein Beitrag veröffentlicht wurde oder fehlgeschlagen ist; jede Zustellung ist signiert, damit Sie prüfen können, dass sie von ContentArc kommt. Die vollständige Referenz finden Sie in der App."
+        "x": "Öffnen Sie mit Publisher und Enterprise **Entwickler** im Kontomenü, um API-Schlüssel und Webhooks zu erstellen. Mit einem Schlüssel können Ihre Tools eine Kampagne starten (aus einer Idee oder der Adresse eines Artikels), ihren Fortschritt verfolgen und Beiträge und Analysen abrufen. Über die API lassen sich auch Beiträge bearbeiten, planen und wieder ausplanen sowie ihre Videos erstellen. Webhooks melden Ihren Tools, wenn eine Kampagne fertig ist und wenn ein Beitrag veröffentlicht wurde oder fehlgeschlagen ist; jede Zustellung ist signiert, damit Sie prüfen können, dass sie von ContentArc kommt. Die vollständige Referenz finden Sie in der App."
+      },
+      {
+        "t": "h2",
+        "id": "assistant",
+        "x": "KI-Assistenten (MCP)"
+      },
+      {
+        "t": "p",
+        "x": "Mit Publisher und Enterprise kann ein KI-Assistent mit MCP-Unterstützung (etwa Claude oder Cursor) für Sie in ContentArc arbeiten."
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Fügen Sie in Ihrem Assistenten einen Connector (oder MCP-Server) mit dieser Adresse hinzu: **https://app.contentarc.app/api/mcp**",
+          "ContentArc öffnet sich im Browser. Melden Sie sich an, prüfen Sie, welche App anfragt, und klicken Sie auf **Erlauben**.",
+          "Sagen Sie, was Sie brauchen, zum Beispiel: „Schreib eine Kampagne zu diesem Artikel“ oder „Welche Beiträge liefen diesen Monat am besten?“"
+        ]
+      },
+      {
+        "t": "p",
+        "x": "Der Assistent nutzt das Kontingent Ihres Tarifs und kann Beiträge auf Ihren Social-Konten planen; verbinden Sie deshalb nur Apps, denen Sie vertrauen. Verbundene Apps sehen und trennen Sie unter **Entwickler**. Tools, die keine Anmeldeseite öffnen können, nutzen stattdessen einen API-Schlüssel."
       },
       {
         "t": "h2",
@@ -609,7 +652,8 @@
           "**Link-Klicks**: wenn Sie das Klick-Tracking aktivieren, die Zahl der Klicks auf jeden Kurzlink und der Zeitpunkt des letzten Klicks. Wir speichern nicht, wer geklickt hat.",
           "**Nischen- und Wettbewerbsbeobachtung**: Ihre Nischenbeschreibung, die Wettbewerber, denen Sie folgen (Namen, Websites oder öffentliche Handles), und die aus öffentlichen Webseiten erstellten Berichte.",
           "**SaaS-Demovideos**: die Adresse Ihrer App oder der hochgeladene App-Build, das angegebene Testkonto (verschlüsselt gespeichert), das Storyboard sowie die Screenshots, Aufnahmen und Videos Ihrer App.",
-          "**API und Webhooks**: ein Fingerabdruck jedes API-Schlüssels (nie der Schlüssel selbst), Ihre Webhook-Adressen und ein Protokoll ihrer Zustellungen."
+          "**API und Webhooks**: ein Fingerabdruck jedes API-Schlüssels (nie der Schlüssel selbst), Ihre Webhook-Adressen und ein Protokoll ihrer Zustellungen.",
+          "**Verbundene Apps**: Wenn Sie einem KI-Assistenten oder einer anderen App Zugriff auf Ihr Konto geben, deren Name, Zeitpunkt der Verbindung und der letzten Nutzung sowie Fingerabdrücke ihrer Zugangscodes (nie die Codes selbst)."
         ]
       },
       {
@@ -648,6 +692,7 @@
           "**Brevo**: Transaktions-E-Mails, Kontaktverwaltung und (bei Zustimmung) Newsletter.",
           "**Anbieter von KI-Modellen** (etwa Anthropic, OpenAI, Google oder DeepSeek): deine Produktangaben und Kampagnenideen werden an das Modell gesendet, das deine Inhalte erstellt oder umschreibt. Wir nutzen ihre Business-APIs; wie jeder Anbieter API-Daten behandelt, regeln seine eigenen Bedingungen.",
           "**Upload-Post**: veröffentlicht die freigegebenen Beiträge auf den verbundenen Social-Konten und verwaltet den dafür erteilten Zugang.",
+          "**Ihr Newsletter-Tool** (Brevo, Mailchimp, MailerLite, Kit, SendFox, Lumail oder beehiiv): Wenn Sie eines verbinden, werden die freigegebenen Newsletter mit einem verschlüsselt gespeicherten API-Schlüssel dorthin übertragen. Ihre Abonnenten bleiben in diesem Tool.",
           "**Anbieter von Bildmodellen** (etwa Black Forest Labs, Ideogram, OpenAI, Google oder Cloudflare Workers AI): Eine Textbeschreibung des Bildes, verfasst auf Basis deines Beitrags oder deiner Folie, wird gesendet, um Beitrags- und Folienbilder zu erzeugen.",
           "**Stockfoto-Anbieter** (etwa Pexels, Pixabay oder Unsplash): Wenn du Stockfotos wählst, werden einige Suchbegriffe aus deinem Beitrag oder deiner Folie gesendet, um passende Fotos zu finden. Es werden keine personenbezogenen Daten übermittelt.",
           "**Weitere Veröffentlichungswege**: Je nachdem, wie Sie ein Konto verbinden, werden Beiträge direkt über die API des Netzwerks (Meta für Facebook und Instagram, Threads, Bluesky) oder über Zernio oder Buffer veröffentlicht, die dann den von Ihnen gewährten Zugriff halten.",
@@ -655,7 +700,8 @@
           "**Appetize**: betreibt die gehosteten Android- und iPhone-Geräte für mobile Demovideos, mit dem von Ihnen hochgeladenen App-Build.",
           "**Shotstack**: setzt Videos aus Skripten, Screenshots und Aufnahmen zusammen. Sprecherstimmen erzeugt ein KI-Text-to-Speech-Anbieter (etwa OpenAI).",
           "**KI-Video- und Sprachanbieter** (z. B. fal.ai, Hugging Face, LTX, Google Gemini, ElevenLabs oder Microsoft Azure): Eine kurze Textbeschreibung eines Reaktionsclips oder die Skriptzeilen eines Videos werden gesendet, um Videoclips oder Voice-overs zu erzeugen. Aufnahmen und Reaktionsclips, die Sie hochladen, werden bei Supabase gespeichert und an den Video-Renderer gesendet (FFmpeg-Dienst von Upload-Post oder Shotstack).",
-          "**Webrecherche**: Die Nischen- und Wettbewerbsbeobachtung nutzt die Websuche eines KI-Modellanbieters (etwa Anthropic). Sie erhält Ihre Nischenbeschreibung und die beobachteten Wettbewerber, nicht Ihre Kontodaten."
+          "**Webrecherche**: Die Nischen- und Wettbewerbsbeobachtung nutzt die Websuche eines KI-Modellanbieters (etwa Anthropic). Sie erhält Ihre Nischenbeschreibung und die beobachteten Wettbewerber, nicht Ihre Kontodaten.",
+          "**Von Ihnen verbundene Apps**: Ein KI-Assistent oder eine andere App, der Sie den Zugriff erlauben, kann Ihre Produkte, Kampagnen, Beiträge und Ergebnisse lesen. Sie erhält diese auf Ihren Wunsch; für die weitere Verwendung gelten die Bedingungen und Datenschutzhinweise ihres Anbieters."
         ]
       },
       {
@@ -751,6 +797,10 @@
       {
         "t": "p",
         "x": "**API.** Halten Sie Ihre API-Schlüssel geheim: Wer einen Schlüssel hat, kann im Rahmen Ihres Tarifs für Ihr Konto handeln. Wir können die Zahl der Anfragen begrenzen und missbrauchte Schlüssel sperren. Webhooks werden nach bestem Bemühen und mit Wiederholungsversuchen zugestellt."
+      },
+      {
+        "t": "p",
+        "x": "**Verbundene Apps.** Wenn Sie einem KI-Assistenten oder einer anderen App Zugriff auf Ihr Konto geben, kann sie im Rahmen Ihres Tarifs für Sie handeln und auch Beiträge auf Ihren Social-Konten planen. Diese Handlungen gelten als Ihre eigenen: Verbinden Sie nur Apps, denen Sie vertrauen, und trennen Sie sie in der App, wenn Sie sie nicht mehr brauchen."
       },
       {
         "t": "h2",
