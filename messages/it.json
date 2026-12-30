@@ -554,7 +554,7 @@
       },
       {
         "t": "p",
-        "x": "Confronta i piani nella [sezione prezzi](/#pricing). Passa a un piano superiore da **Piani** nell'app; i pagamenti sono gestiti in modo sicuro da Stripe. Cambia piano, aggiorna la carta, scarica le fatture o disdici da **Fatturazione**. Un piano disdetto resta attivo fino alla fine del periodo pagato."
+        "x": "Confronta i piani nella [sezione prezzi](/#pricing). Passa a un piano superiore da **Piani** nell'app; i pagamenti sono gestiti in modo sicuro da Stripe. Cambia piano, aggiorna la carta, scarica le fatture o disdici da **Fatturazione**. Un piano disdetto resta attivo fino alla fine del periodo pagato. Se un pagamento non va a buon fine, ti scriviamo il giorno dopo: paga da quell'email o aggiorna la carta entro 7 giorni per mantenere il piano."
       },
       {
         "t": "h2",
@@ -819,6 +819,7 @@
         "x": [
           "Il piano gratuito è offerto con i limiti indicati nella pagina dei prezzi e può cambiare nel tempo.",
           "I piani a pagamento sono fatturati in anticipo, mensilmente o annualmente, tramite Stripe, e si rinnovano automaticamente fino alla disdetta.",
+          "Se un pagamento non va a buon fine, ti avvisiamo via email il giorno dopo ed effettuiamo fino a 3 tentativi di pagamento in totale. Se è ancora in sospeso 7 giorni dopo il primo errore, annulliamo l'abbonamento e il tuo account passa al piano gratuito. Conservi i tuoi contenuti e non devi nulla per il periodo non pagato.",
           "Puoi disdire in qualsiasi momento dal portale di fatturazione; il piano resta attivo fino alla fine del periodo in corso. I pagamenti non sono rimborsabili, salvo quanto previsto alla sezione 4 (diritto di recesso) o ove richiesto dalla legge.",
           "Se sei un consumatore nel Regno Unito o nell'UE, accetti che il servizio inizi subito dopo l'acquisto; i tuoi diritti di legge non sono pregiudicati.",
           "Possiamo modificare i prezzi con un preavviso di almeno 30 giorni prima del tuo prossimo rinnovo.",

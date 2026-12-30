@@ -554,7 +554,7 @@
       },
       {
         "t": "p",
-        "x": "Vergleiche die Tarife im [Preisbereich](/#pricing). Upgrade unter **Tarife** in der App; Zahlungen werden sicher über Stripe abgewickelt. Tarif wechseln, Karte aktualisieren, Rechnungen herunterladen oder kündigen kannst du unter **Abrechnung**. Ein gekündigter Tarif bleibt bis zum Ende des bezahlten Zeitraums aktiv."
+        "x": "Vergleiche die Tarife im [Preisbereich](/#pricing). Upgrade unter **Tarife** in der App; Zahlungen werden sicher über Stripe abgewickelt. Tarif wechseln, Karte aktualisieren, Rechnungen herunterladen oder kündigen kannst du unter **Abrechnung**. Ein gekündigter Tarif bleibt bis zum Ende des bezahlten Zeitraums aktiv. Schlägt eine Zahlung fehl, schreiben wir dir am nächsten Tag: Zahle über diese E-Mail oder aktualisiere deine Karte innerhalb von 7 Tagen, um deinen Tarif zu behalten."
       },
       {
         "t": "h2",
@@ -819,6 +819,7 @@
         "x": [
           "Der kostenlose Tarif wird mit den auf unserer Preisseite genannten Limits angeboten und kann sich ändern.",
           "Bezahlte Tarife werden im Voraus monatlich oder jährlich über Stripe abgerechnet und verlängern sich automatisch bis zur Kündigung.",
+          "Schlägt eine Zahlung fehl, informieren wir dich am nächsten Tag per E-Mail und unternehmen insgesamt bis zu 3 Zahlungsversuche. Ist die Zahlung 7 Tage nach dem ersten Fehlschlag noch offen, kündigen wir dein Abo und dein Konto wechselt in den kostenlosen Tarif. Du behältst deine Inhalte und schuldest für den unbezahlten Zeitraum nichts.",
           "Du kannst jederzeit im Abrechnungsportal kündigen; dein Tarif bleibt bis zum Ende des laufenden Zeitraums aktiv. Zahlungen werden nicht erstattet, außer wie in Abschnitt 4 (Widerrufsrecht) beschrieben oder wenn das Gesetz es verlangt.",
           "Wenn du Verbraucher im Vereinigten Königreich oder in der EU bist, stimmst du zu, dass der Dienst unmittelbar nach dem Kauf beginnt; deine gesetzlichen Rechte bleiben unberührt.",
           "Wir können Preise mit mindestens 30 Tagen Vorlauf vor deiner nächsten Verlängerung ändern.",

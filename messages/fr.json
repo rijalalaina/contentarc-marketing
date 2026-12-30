@@ -554,7 +554,7 @@
       },
       {
         "t": "p",
-        "x": "Comparez les offres dans la [section tarifs](/#pricing). Passez à l'offre supérieure depuis **Offres** dans l'app ; les paiements sont gérés de façon sécurisée par Stripe. Changez d'offre, mettez à jour votre carte, téléchargez vos factures ou résiliez depuis **Facturation**. Une offre résiliée reste active jusqu'à la fin de la période payée."
+        "x": "Comparez les offres dans la [section tarifs](/#pricing). Passez à l'offre supérieure depuis **Offres** dans l'app ; les paiements sont gérés de façon sécurisée par Stripe. Changez d'offre, mettez à jour votre carte, téléchargez vos factures ou résiliez depuis **Facturation**. Une offre résiliée reste active jusqu'à la fin de la période payée. Si un paiement échoue, nous vous écrivons le lendemain : payez depuis cet e-mail ou mettez à jour votre carte sous 7 jours pour garder votre offre."
       },
       {
         "t": "h2",
@@ -819,6 +819,7 @@
         "x": [
           "L'offre gratuite est proposée avec les limites indiquées sur notre page tarifs et peut évoluer.",
           "Les offres payantes sont facturées d'avance, mensuellement ou annuellement, via Stripe, et se renouvellent automatiquement jusqu'à résiliation.",
+          "Si un paiement échoue, nous vous prévenons par e-mail le lendemain et effectuons jusqu'à 3 tentatives de paiement au total. S'il reste impayé 7 jours après le premier échec, nous résilions votre abonnement et votre compte passe à l'offre gratuite. Vous conservez vos contenus et ne devez rien pour la période impayée.",
           "Vous pouvez résilier à tout moment depuis le portail de facturation ; votre offre reste active jusqu'à la fin de la période en cours. Les paiements ne sont pas remboursables, sauf dans les cas prévus à l'article 4 (droit de rétractation) ou si la loi l'exige.",
           "Si vous êtes un consommateur au Royaume-Uni ou dans l'UE, vous acceptez que le service commence immédiatement après l'achat ; vos droits légaux ne sont pas affectés.",
           "Nous pouvons modifier nos prix avec un préavis d'au moins 30 jours avant votre prochain renouvellement.",

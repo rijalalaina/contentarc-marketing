@@ -554,7 +554,7 @@
       },
       {
         "t": "p",
-        "x": "Compare plans in the [pricing section](/#pricing). Upgrade from **Plans** inside the app; payments are handled securely by Stripe. Change plan, update your card, download invoices or cancel from **Billing**. A cancelled plan stays active until the end of the period you paid for."
+        "x": "Compare plans in the [pricing section](/#pricing). Upgrade from **Plans** inside the app; payments are handled securely by Stripe. Change plan, update your card, download invoices or cancel from **Billing**. A cancelled plan stays active until the end of the period you paid for. If a payment fails, we email you the next day: pay from that email or update your card within 7 days to keep your plan."
       },
       {
         "t": "h2",
@@ -817,6 +817,7 @@
         "x": [
           "The free plan is offered with the limits shown on our pricing page and may change over time.",
           "Paid plans are billed in advance, monthly or yearly, through Stripe, and renew automatically until cancelled.",
+          "If a payment fails, we email you the next day and make up to 3 payment attempts in total. If the payment is still outstanding 7 days after it first failed, we cancel your subscription and your account moves to the free plan. You keep your content and don't owe anything for the unpaid period.",
           "You can cancel anytime from the billing portal; your plan stays active until the end of the current period. Payments are non-refundable, except as described in section 4 (right of withdrawal) or where required by law.",
           "If you are a consumer in the EU/UK, you agree that the service starts immediately after purchase; your statutory rights are not affected.",
           "We may change prices with at least 30 days' notice before your next renewal.",

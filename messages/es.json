@@ -554,7 +554,7 @@
       },
       {
         "t": "p",
-        "x": "Compara los planes en la [sección de precios](/#pricing). Mejora tu plan desde **Planes** en la app; los pagos los gestiona Stripe de forma segura. Cambia de plan, actualiza tu tarjeta, descarga facturas o cancela desde **Facturación**. Un plan cancelado sigue activo hasta el final del periodo pagado."
+        "x": "Compara los planes en la [sección de precios](/#pricing). Mejora tu plan desde **Planes** en la app; los pagos los gestiona Stripe de forma segura. Cambia de plan, actualiza tu tarjeta, descarga facturas o cancela desde **Facturación**. Un plan cancelado sigue activo hasta el final del periodo pagado. Si un pago falla, te escribimos al día siguiente: paga desde ese correo o actualiza tu tarjeta en un plazo de 7 días para conservar tu plan."
       },
       {
         "t": "h2",
@@ -819,6 +819,7 @@
         "x": [
           "El plan gratuito se ofrece con los límites indicados en nuestra página de precios y puede cambiar con el tiempo.",
           "Los planes de pago se facturan por adelantado, mensual o anualmente, a través de Stripe, y se renuevan automáticamente hasta que los canceles.",
+          "Si un pago falla, te avisamos por correo al día siguiente y hacemos hasta 3 intentos de cobro en total. Si sigue pendiente 7 días después del primer fallo, cancelamos tu suscripción y tu cuenta pasa al plan gratuito. Conservas tu contenido y no debes nada por el periodo no pagado.",
           "Puedes cancelar en cualquier momento desde el portal de facturación; tu plan sigue activo hasta el final del periodo en curso. Los pagos no son reembolsables, salvo lo previsto en la sección 4 (derecho de desistimiento) o cuando la ley lo exija.",
           "Si eres consumidor en el Reino Unido o la UE, aceptas que el servicio empiece inmediatamente después de la compra; tus derechos legales no se ven afectados.",
           "Podemos cambiar los precios con al menos 30 días de antelación antes de tu próxima renovación.",
